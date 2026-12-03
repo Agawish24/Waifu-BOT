@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+.env
+
+# Logs and state (contains user data)
+logs/
+logs_android/
+screenshots/
+screenshots_android/
+*.jsonl
+*.json
+worker_state.json
+control_state.json
+control_config.json
+
+# OS
+.DS_Store
+Thumbs.db
+cheat_analysis/
